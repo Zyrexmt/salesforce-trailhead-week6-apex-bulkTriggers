@@ -1,0 +1,5 @@
+// 1
+// Exemplo de código usado para ser possível consultar/monitorar o metodo assincrono. A partir ddo jobID gerado
+// quando o trabalho é rodado.
+
+SELECT Id, Status, NumberOfErrors FROM AsyncApexJob WHERE Id = :jobID WITH USER_MODE
